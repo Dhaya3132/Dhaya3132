@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dhayalan N U 👋</h1>
+<h1 align="center">Hi, I'm Dhaya 👋</h1>
 <h3 align="center">Full Stack Software Engineer | React.js • Node.js • Enterprise Retail Systems</h3>
 
 <p align="center">
